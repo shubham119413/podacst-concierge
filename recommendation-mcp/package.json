@@ -1,0 +1,20 @@
+{
+  "name": "recommendation-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MCP server for career recommendations based on podcast summaries",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "keywords": ["mcp", "recommendation", "career", "podcast", "atxp"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "@atxp/client": "^0.2.0",
+    "openai": "^4.77.0",
+    "dotenv": "^16.4.5"
+  }
+}

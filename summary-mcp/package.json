@@ -1,0 +1,20 @@
+{
+  "name": "summary-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MCP server for podcast summarization using ATXP LLM",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "keywords": ["mcp", "summary", "podcast", "atxp"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "@atxp/client": "^0.2.0",
+    "openai": "^4.77.0",
+    "dotenv": "^16.4.5"
+  }
+}

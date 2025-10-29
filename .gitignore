@@ -1,0 +1,43 @@
+# OS/editor
+.DS_Store
+*.log
+
+# Node
+node_modules/
+npm-debug.log*
+pnpm-lock.yaml
+yarn.lock
+
+# Python
+__pycache__/
+venv/
+
+# Env and local config
+.env
+.env.*
+!*.env.example
+podcast-career-agent/.env.local
+recommendation-mcp/.env
+summary-mcp/.env
+rss-parser-mcp/.env
+transcription-mcp-python/.env
+
+# Local data/state
+podcast-career-agent/data/*.json
+recommendation-mcp/recommendations/
+summary-mcp/summaries/
+rss-parser-mcp/rss-cache/
+transcription-mcp-python/transcripts/
+
+# Temp/outputs we generate
+**/temp_*.js
+**/output_*.json
+
+# Media
+*.mp3
+*.wav
+*.m4a
+
+# Dev experiments
+whisper-test/
+*.m4a
